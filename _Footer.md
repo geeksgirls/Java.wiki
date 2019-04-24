@@ -1,1 +1,1 @@
-Edited on 24th April 2019 by Kedari
+Edited on 24 April 2019 by Kedari
